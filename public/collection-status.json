@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checkedAt": "2026-11-27T21:56:39.304181Z",
-  "editionDate": "2026-11-27",
+  "checkedAt": "2026-11-28T20:53:51.491878Z",
+  "editionDate": "2026-11-28",
   "outcome": "skipped",
   "reason": "insufficient-stories",
   "eligible": {
@@ -82,7 +82,7 @@
       "exclusions": {
         "duplicate": 0,
         "unavailable": 0,
-        "unsuitable": 14,
+        "unsuitable": 13,
         "insufficientEvidence": 0,
         "requestLimit": 1,
         "noRecentEntries": 0
@@ -103,7 +103,7 @@
     }
   ],
   "workflow": {
-    "runId": "46073488491",
+    "runId": "46188742838",
     "runAttempt": 1
   }
 }
