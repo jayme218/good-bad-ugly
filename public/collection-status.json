@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-02T11:46:51.520878Z",
-  "editionDate": "2026-12-02",
+  "checkedAt": "2026-12-03T15:51:09.717923Z",
+  "editionDate": "2026-12-03",
   "outcome": "skipped",
   "reason": "insufficient-stories",
   "eligible": {
-    "good": 0,
+    "good": 1,
     "bad": 0,
     "ugly": 0
   },
@@ -17,7 +17,7 @@
       "exclusions": {
         "duplicate": 0,
         "unavailable": 0,
-        "unsuitable": 24,
+        "unsuitable": 26,
         "insufficientEvidence": 0,
         "requestLimit": 0,
         "noRecentEntries": 0
@@ -30,10 +30,10 @@
       "exclusions": {
         "duplicate": 0,
         "unavailable": 0,
-        "unsuitable": 0,
+        "unsuitable": 1,
         "insufficientEvidence": 0,
         "requestLimit": 0,
-        "noRecentEntries": 5
+        "noRecentEntries": 4
       }
     },
     {
@@ -52,11 +52,11 @@
     {
       "id": "nsf",
       "name": "U.S. National Science Foundation",
-      "candidates": 0,
+      "candidates": 1,
       "exclusions": {
         "duplicate": 0,
         "unavailable": 0,
-        "unsuitable": 1,
+        "unsuitable": 2,
         "insufficientEvidence": 0,
         "requestLimit": 0,
         "noRecentEntries": 0
@@ -67,7 +67,7 @@
       "name": "U.S. Bureau of Economic Analysis",
       "candidates": 0,
       "exclusions": {
-        "duplicate": 1,
+        "duplicate": 0,
         "unavailable": 0,
         "unsuitable": 1,
         "insufficientEvidence": 0,
@@ -82,7 +82,7 @@
       "exclusions": {
         "duplicate": 0,
         "unavailable": 0,
-        "unsuitable": 12,
+        "unsuitable": 13,
         "insufficientEvidence": 1,
         "requestLimit": 0,
         "noRecentEntries": 0
@@ -103,7 +103,7 @@
     }
   ],
   "workflow": {
-    "runId": "46874533635",
+    "runId": "47143478660",
     "runAttempt": 1
   }
 }
