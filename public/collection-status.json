@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-04T21:28:28.083613Z",
-  "editionDate": "2026-12-04",
+  "checkedAt": "2026-12-05T21:16:16.462946Z",
+  "editionDate": "2026-12-05",
   "outcome": "skipped",
   "reason": "insufficient-stories",
   "eligible": {
     "good": 2,
     "bad": 0,
-    "ugly": 2
+    "ugly": 7
   },
   "sources": [
     {
@@ -78,12 +78,12 @@
     {
       "id": "doj",
       "name": "U.S. Department of Justice",
-      "candidates": 0,
+      "candidates": 5,
       "exclusions": {
         "duplicate": 0,
-        "unavailable": 1,
-        "unsuitable": 0,
-        "insufficientEvidence": 0,
+        "unavailable": 0,
+        "unsuitable": 19,
+        "insufficientEvidence": 1,
         "requestLimit": 0,
         "noRecentEntries": 0
       }
@@ -103,7 +103,7 @@
     }
   ],
   "workflow": {
-    "runId": "47428896159",
+    "runId": "47570180051",
     "runAttempt": 1
   }
 }
