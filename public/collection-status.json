@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-05T21:16:16.462946Z",
-  "editionDate": "2026-12-05",
+  "checkedAt": "2026-12-06T21:15:38.358026Z",
+  "editionDate": "2026-12-06",
   "outcome": "skipped",
   "reason": "insufficient-stories",
   "eligible": {
@@ -103,7 +103,7 @@
     }
   ],
   "workflow": {
-    "runId": "47570180051",
+    "runId": "47702729205",
     "runAttempt": 1
   }
 }
