@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-06T21:15:38.358026Z",
-  "editionDate": "2026-12-06",
+  "checkedAt": "2026-12-08T02:57:44.697872Z",
+  "editionDate": "2026-12-07",
   "outcome": "skipped",
   "reason": "insufficient-stories",
   "eligible": {
-    "good": 2,
+    "good": 4,
     "bad": 0,
-    "ugly": 7
+    "ugly": 8
   },
   "sources": [
     {
@@ -16,8 +16,8 @@
       "candidates": 1,
       "exclusions": {
         "duplicate": 0,
-        "unavailable": 0,
-        "unsuitable": 29,
+        "unavailable": 1,
+        "unsuitable": 19,
         "insufficientEvidence": 0,
         "requestLimit": 0,
         "noRecentEntries": 0
@@ -52,11 +52,11 @@
     {
       "id": "nsf",
       "name": "U.S. National Science Foundation",
-      "candidates": 1,
+      "candidates": 3,
       "exclusions": {
         "duplicate": 0,
         "unavailable": 0,
-        "unsuitable": 2,
+        "unsuitable": 1,
         "insufficientEvidence": 0,
         "requestLimit": 0,
         "noRecentEntries": 0
@@ -78,12 +78,12 @@
     {
       "id": "doj",
       "name": "U.S. Department of Justice",
-      "candidates": 5,
+      "candidates": 6,
       "exclusions": {
         "duplicate": 0,
         "unavailable": 0,
         "unsuitable": 19,
-        "insufficientEvidence": 1,
+        "insufficientEvidence": 0,
         "requestLimit": 0,
         "noRecentEntries": 0
       }
@@ -103,7 +103,7 @@
     }
   ],
   "workflow": {
-    "runId": "47702729205",
+    "runId": "47974949699",
     "runAttempt": 1
   }
 }
