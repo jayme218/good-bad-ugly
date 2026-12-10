@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-09T00:03:56.287965Z",
-  "editionDate": "2026-12-08",
+  "checkedAt": "2026-12-10T04:07:03.168106Z",
+  "editionDate": "2026-12-09",
   "outcome": "skipped",
   "reason": "insufficient-stories",
   "eligible": {
-    "good": 4,
+    "good": 3,
     "bad": 0,
     "ugly": 7
   },
@@ -16,8 +16,8 @@
       "candidates": 1,
       "exclusions": {
         "duplicate": 0,
-        "unavailable": 1,
-        "unsuitable": 19,
+        "unavailable": 0,
+        "unsuitable": 29,
         "insufficientEvidence": 0,
         "requestLimit": 0,
         "noRecentEntries": 0
@@ -30,10 +30,10 @@
       "exclusions": {
         "duplicate": 0,
         "unavailable": 0,
-        "unsuitable": 2,
+        "unsuitable": 1,
         "insufficientEvidence": 0,
         "requestLimit": 0,
-        "noRecentEntries": 3
+        "noRecentEntries": 4
       }
     },
     {
@@ -52,11 +52,11 @@
     {
       "id": "nsf",
       "name": "U.S. National Science Foundation",
-      "candidates": 3,
+      "candidates": 2,
       "exclusions": {
         "duplicate": 0,
         "unavailable": 0,
-        "unsuitable": 2,
+        "unsuitable": 3,
         "insufficientEvidence": 0,
         "requestLimit": 0,
         "noRecentEntries": 0
@@ -69,7 +69,7 @@
       "exclusions": {
         "duplicate": 0,
         "unavailable": 0,
-        "unsuitable": 2,
+        "unsuitable": 1,
         "insufficientEvidence": 0,
         "requestLimit": 0,
         "noRecentEntries": 0
@@ -82,9 +82,9 @@
       "exclusions": {
         "duplicate": 0,
         "unavailable": 0,
-        "unsuitable": 19,
+        "unsuitable": 20,
         "insufficientEvidence": 0,
-        "requestLimit": 1,
+        "requestLimit": 0,
         "noRecentEntries": 0
       }
     },
@@ -103,7 +103,7 @@
     }
   ],
   "workflow": {
-    "runId": "48192516172",
+    "runId": "48469477560",
     "runAttempt": 1
   }
 }
