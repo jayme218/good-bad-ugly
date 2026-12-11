@@ -1,23 +1,23 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-10T04:07:03.168106Z",
-  "editionDate": "2026-12-09",
+  "checkedAt": "2026-12-11T06:34:32.201090Z",
+  "editionDate": "2026-12-11",
   "outcome": "skipped",
   "reason": "insufficient-stories",
   "eligible": {
-    "good": 3,
+    "good": 5,
     "bad": 0,
-    "ugly": 7
+    "ugly": 6
   },
   "sources": [
     {
       "id": "nasa",
       "name": "NASA",
-      "candidates": 1,
+      "candidates": 3,
       "exclusions": {
         "duplicate": 0,
         "unavailable": 0,
-        "unsuitable": 29,
+        "unsuitable": 27,
         "insufficientEvidence": 0,
         "requestLimit": 0,
         "noRecentEntries": 0
@@ -30,20 +30,20 @@
       "exclusions": {
         "duplicate": 0,
         "unavailable": 0,
-        "unsuitable": 1,
+        "unsuitable": 2,
         "insufficientEvidence": 0,
         "requestLimit": 0,
-        "noRecentEntries": 4
+        "noRecentEntries": 3
       }
     },
     {
       "id": "ftc",
       "name": "Federal Trade Commission",
-      "candidates": 2,
+      "candidates": 1,
       "exclusions": {
         "duplicate": 0,
         "unavailable": 0,
-        "unsuitable": 3,
+        "unsuitable": 1,
         "insufficientEvidence": 0,
         "requestLimit": 0,
         "noRecentEntries": 0
@@ -70,7 +70,7 @@
         "duplicate": 0,
         "unavailable": 0,
         "unsuitable": 1,
-        "insufficientEvidence": 0,
+        "insufficientEvidence": 1,
         "requestLimit": 0,
         "noRecentEntries": 0
       }
@@ -95,15 +95,15 @@
       "exclusions": {
         "duplicate": 0,
         "unavailable": 0,
-        "unsuitable": 1,
+        "unsuitable": 0,
         "insufficientEvidence": 0,
         "requestLimit": 0,
-        "noRecentEntries": 0
+        "noRecentEntries": 1
       }
     }
   ],
   "workflow": {
-    "runId": "48469477560",
+    "runId": "48729347159",
     "runAttempt": 1
   }
 }
