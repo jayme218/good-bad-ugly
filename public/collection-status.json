@@ -1,23 +1,23 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-11T06:34:32.201090Z",
-  "editionDate": "2026-12-11",
+  "checkedAt": "2026-12-12T06:31:38.284084Z",
+  "editionDate": "2026-12-12",
   "outcome": "skipped",
   "reason": "insufficient-stories",
   "eligible": {
-    "good": 5,
+    "good": 3,
     "bad": 0,
-    "ugly": 6
+    "ugly": 7
   },
   "sources": [
     {
       "id": "nasa",
       "name": "NASA",
-      "candidates": 3,
+      "candidates": 0,
       "exclusions": {
         "duplicate": 0,
         "unavailable": 0,
-        "unsuitable": 27,
+        "unsuitable": 30,
         "insufficientEvidence": 0,
         "requestLimit": 0,
         "noRecentEntries": 0
@@ -30,10 +30,10 @@
       "exclusions": {
         "duplicate": 0,
         "unavailable": 0,
-        "unsuitable": 2,
+        "unsuitable": 1,
         "insufficientEvidence": 0,
         "requestLimit": 0,
-        "noRecentEntries": 3
+        "noRecentEntries": 4
       }
     },
     {
@@ -56,7 +56,7 @@
       "exclusions": {
         "duplicate": 0,
         "unavailable": 0,
-        "unsuitable": 3,
+        "unsuitable": 4,
         "insufficientEvidence": 0,
         "requestLimit": 0,
         "noRecentEntries": 0
@@ -78,32 +78,32 @@
     {
       "id": "doj",
       "name": "U.S. Department of Justice",
-      "candidates": 5,
+      "candidates": 6,
       "exclusions": {
         "duplicate": 0,
         "unavailable": 0,
-        "unsuitable": 20,
+        "unsuitable": 18,
         "insufficientEvidence": 0,
-        "requestLimit": 0,
+        "requestLimit": 1,
         "noRecentEntries": 0
       }
     },
     {
       "id": "fda",
       "name": "U.S. Food and Drug Administration",
-      "candidates": 0,
+      "candidates": 1,
       "exclusions": {
         "duplicate": 0,
         "unavailable": 0,
         "unsuitable": 0,
         "insufficientEvidence": 0,
         "requestLimit": 0,
-        "noRecentEntries": 1
+        "noRecentEntries": 0
       }
     }
   ],
   "workflow": {
-    "runId": "48729347159",
+    "runId": "48941996476",
     "runAttempt": 1
   }
 }
