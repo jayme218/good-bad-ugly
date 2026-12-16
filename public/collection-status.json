@@ -1,23 +1,23 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-15T10:46:35.799478Z",
-  "editionDate": "2026-12-15",
+  "checkedAt": "2026-12-16T06:32:12.650181Z",
+  "editionDate": "2026-12-16",
   "outcome": "skipped",
   "reason": "insufficient-stories",
   "eligible": {
-    "good": 1,
+    "good": 6,
     "bad": 0,
-    "ugly": 1
+    "ugly": 8
   },
   "sources": [
     {
       "id": "nasa",
       "name": "NASA",
-      "candidates": 1,
+      "candidates": 4,
       "exclusions": {
         "duplicate": 0,
         "unavailable": 0,
-        "unsuitable": 29,
+        "unsuitable": 26,
         "insufficientEvidence": 0,
         "requestLimit": 0,
         "noRecentEntries": 0
@@ -43,7 +43,7 @@
       "exclusions": {
         "duplicate": 0,
         "unavailable": 0,
-        "unsuitable": 1,
+        "unsuitable": 3,
         "insufficientEvidence": 0,
         "requestLimit": 0,
         "noRecentEntries": 0
@@ -56,7 +56,7 @@
       "exclusions": {
         "duplicate": 0,
         "unavailable": 0,
-        "unsuitable": 5,
+        "unsuitable": 4,
         "insufficientEvidence": 0,
         "requestLimit": 0,
         "noRecentEntries": 0
@@ -69,7 +69,7 @@
       "exclusions": {
         "duplicate": 0,
         "unavailable": 0,
-        "unsuitable": 1,
+        "unsuitable": 0,
         "insufficientEvidence": 1,
         "requestLimit": 0,
         "noRecentEntries": 0
@@ -78,24 +78,24 @@
     {
       "id": "doj",
       "name": "U.S. Department of Justice",
-      "candidates": 0,
+      "candidates": 7,
       "exclusions": {
         "duplicate": 0,
-        "unavailable": 1,
-        "unsuitable": 0,
+        "unavailable": 0,
+        "unsuitable": 16,
         "insufficientEvidence": 0,
-        "requestLimit": 0,
+        "requestLimit": 2,
         "noRecentEntries": 0
       }
     },
     {
       "id": "fda",
       "name": "U.S. Food and Drug Administration",
-      "candidates": 0,
+      "candidates": 2,
       "exclusions": {
         "duplicate": 0,
-        "unavailable": 1,
-        "unsuitable": 0,
+        "unavailable": 0,
+        "unsuitable": 1,
         "insufficientEvidence": 0,
         "requestLimit": 0,
         "noRecentEntries": 0
@@ -103,7 +103,7 @@
     }
   ],
   "workflow": {
-    "runId": "49522079408",
+    "runId": "49735668650",
     "runAttempt": 1
   }
 }
