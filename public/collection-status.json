@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-16T21:41:48.266456Z",
-  "editionDate": "2026-12-16",
+  "checkedAt": "2026-12-17T18:24:24.343651Z",
+  "editionDate": "2026-12-17",
   "outcome": "skipped",
   "reason": "insufficient-stories",
   "eligible": {
-    "good": 5,
+    "good": 3,
     "bad": 0,
     "ugly": 7
   },
@@ -13,11 +13,11 @@
     {
       "id": "nasa",
       "name": "NASA",
-      "candidates": 3,
+      "candidates": 1,
       "exclusions": {
         "duplicate": 0,
         "unavailable": 0,
-        "unsuitable": 27,
+        "unsuitable": 29,
         "insufficientEvidence": 0,
         "requestLimit": 0,
         "noRecentEntries": 0
@@ -30,10 +30,10 @@
       "exclusions": {
         "duplicate": 0,
         "unavailable": 0,
-        "unsuitable": 1,
+        "unsuitable": 0,
         "insufficientEvidence": 0,
         "requestLimit": 0,
-        "noRecentEntries": 4
+        "noRecentEntries": 5
       }
     },
     {
@@ -43,7 +43,7 @@
       "exclusions": {
         "duplicate": 0,
         "unavailable": 0,
-        "unsuitable": 2,
+        "unsuitable": 3,
         "insufficientEvidence": 0,
         "requestLimit": 0,
         "noRecentEntries": 0
@@ -56,7 +56,7 @@
       "exclusions": {
         "duplicate": 0,
         "unavailable": 0,
-        "unsuitable": 3,
+        "unsuitable": 2,
         "insufficientEvidence": 0,
         "requestLimit": 0,
         "noRecentEntries": 0
@@ -70,9 +70,9 @@
         "duplicate": 0,
         "unavailable": 0,
         "unsuitable": 0,
-        "insufficientEvidence": 1,
+        "insufficientEvidence": 0,
         "requestLimit": 0,
-        "noRecentEntries": 0
+        "noRecentEntries": 1
       }
     },
     {
@@ -82,9 +82,9 @@
       "exclusions": {
         "duplicate": 0,
         "unavailable": 0,
-        "unsuitable": 16,
+        "unsuitable": 18,
         "insufficientEvidence": 0,
-        "requestLimit": 3,
+        "requestLimit": 1,
         "noRecentEntries": 0
       }
     },
@@ -103,7 +103,7 @@
     }
   ],
   "workflow": {
-    "runId": "49911880180",
+    "runId": "50125526439",
     "runAttempt": 1
   }
 }
