@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-19T17:36:36.973509Z",
-  "editionDate": "2026-12-19",
+  "checkedAt": "2026-12-20T17:43:16.464082Z",
+  "editionDate": "2026-12-20",
   "outcome": "skipped",
   "reason": "insufficient-stories",
   "eligible": {
@@ -16,8 +16,8 @@
       "candidates": 0,
       "exclusions": {
         "duplicate": 0,
-        "unavailable": 3,
-        "unsuitable": 0,
+        "unavailable": 1,
+        "unsuitable": 20,
         "insufficientEvidence": 0,
         "requestLimit": 0,
         "noRecentEntries": 0
@@ -82,8 +82,8 @@
       "exclusions": {
         "duplicate": 0,
         "unavailable": 0,
-        "unsuitable": 18,
-        "insufficientEvidence": 1,
+        "unsuitable": 17,
+        "insufficientEvidence": 2,
         "requestLimit": 0,
         "noRecentEntries": 0
       }
@@ -103,7 +103,7 @@
     }
   ],
   "workflow": {
-    "runId": "50518227214",
+    "runId": "50658361427",
     "runAttempt": 1
   }
 }
