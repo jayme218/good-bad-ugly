@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-21T21:39:28.068150Z",
-  "editionDate": "2026-12-21",
+  "checkedAt": "2026-12-22T19:54:32.351720Z",
+  "editionDate": "2026-12-22",
   "outcome": "skipped",
   "reason": "insufficient-stories",
   "eligible": {
-    "good": 2,
+    "good": 1,
     "bad": 0,
-    "ugly": 5
+    "ugly": 3
   },
   "sources": [
     {
@@ -39,7 +39,7 @@
     {
       "id": "ftc",
       "name": "Federal Trade Commission",
-      "candidates": 2,
+      "candidates": 3,
       "exclusions": {
         "duplicate": 0,
         "unavailable": 0,
@@ -78,12 +78,12 @@
     {
       "id": "doj",
       "name": "U.S. Department of Justice",
-      "candidates": 3,
+      "candidates": 0,
       "exclusions": {
         "duplicate": 0,
-        "unavailable": 0,
-        "unsuitable": 19,
-        "insufficientEvidence": 2,
+        "unavailable": 1,
+        "unsuitable": 0,
+        "insufficientEvidence": 0,
         "requestLimit": 0,
         "noRecentEntries": 0
       }
@@ -91,11 +91,11 @@
     {
       "id": "fda",
       "name": "U.S. Food and Drug Administration",
-      "candidates": 2,
+      "candidates": 1,
       "exclusions": {
         "duplicate": 0,
         "unavailable": 0,
-        "unsuitable": 3,
+        "unsuitable": 2,
         "insufficientEvidence": 0,
         "requestLimit": 0,
         "noRecentEntries": 0
@@ -103,7 +103,7 @@
     }
   ],
   "workflow": {
-    "runId": "50905368473",
+    "runId": "51154649043",
     "runAttempt": 1
   }
 }
