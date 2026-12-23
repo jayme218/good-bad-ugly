@@ -1,29 +1,5 @@
 [
   {
-    "date": "2026-10-31",
-    "url": "https://science.nasa.gov/get-involved/citizen-science/nasa-selects-19-new-citizen-science-proposals-in-2026/"
-  },
-  {
-    "date": "2026-10-31",
-    "url": "https://www.bls.gov/news.release/archives/metro_10282026.htm"
-  },
-  {
-    "date": "2026-10-31",
-    "url": "https://www.ftc.gov/news-events/news/press-releases/2026/10/ftc-states-take-action-against-toast-inc-over-hidden-unauthorized-fees-deceptive-subscription"
-  },
-  {
-    "date": "2026-11-02",
-    "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-plasmid-dna-based-immunotherapy-adults-recurrent-respiratory-papillomatosis"
-  },
-  {
-    "date": "2026-11-02",
-    "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-september-2026"
-  },
-  {
-    "date": "2026-11-02",
-    "url": "https://www.ftc.gov/news-events/news/press-releases/2026/11/ftc-washington-take-action-against-payment-processor-deceiving-small-businesses-about-costs"
-  },
-  {
     "date": "2026-11-25",
     "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-limb-girdle-muscular-dystrophy-type-2ir9"
   },
@@ -34,5 +10,17 @@
   {
     "date": "2026-11-25",
     "url": "https://www.ftc.gov/news-events/news/press-releases/2026/11/shein-pay-100-million-over-allegations-deceptive-unfair-practices"
+  },
+  {
+    "date": "2026-12-23",
+    "url": "https://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer"
+  },
+  {
+    "date": "2026-12-23",
+    "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
+  },
+  {
+    "date": "2026-12-23",
+    "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-sue-roblox-putting-children-risk-online-sexual-predation-deceiving-users-about-safety"
   }
 ]

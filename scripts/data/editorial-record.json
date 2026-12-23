@@ -1,45 +1,45 @@
 {
-  "editionDate": "2026-11-25",
+  "editionDate": "2026-12-23",
   "revision": 0,
-  "checkedAt": "2026-11-25T22:28:40.029795+00:00",
+  "checkedAt": "2026-12-23T19:34:48.003994+00:00",
   "stories": [
     {
       "type": "good",
       "source": "U.S. Food and Drug Administration",
-      "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-limb-girdle-muscular-dystrophy-type-2ir9",
-      "sourceTitle": "FDA Approves First Treatment for Limb-Girdle Muscular Dystrophy Type 2I/R9",
-      "publishedAt": "2026-11-23T18:25:08+00:00",
-      "checkedAt": "2026-11-25T22:28:40.029795+00:00",
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer",
+      "sourceTitle": "FDA Proposes First Major Clinical Trial Regulatory Overhaul in 40 Years, Advances Operation TrialBlazer",
+      "publishedAt": "2026-12-18T16:47:26+00:00",
+      "checkedAt": "2026-12-23T19:34:48.003994+00:00",
       "supportingPassages": [
-        "The U.S. Food and Drug Administration today approved Welgemda (ribitol), the first medicine for treating limb-girdle muscular dystrophy type 2I/R9 (LGMD2I/R9), a rare inherited muscle disease, for adults and pediatric patients weighing at least 30 kg.",
-        "Welgemda is the first therapy approved for any form of limb-girdle muscular dystrophy.",
-        "LGMD2I/R9 is caused by mutations in the FKRP gene, which disrupt a key biological process in muscle cells."
+        "The U.S. Food and Drug Administration today advanced the Trump Administration’s Operation TrialBlazer with two actions: proposing the first major overhaul of its clinical trial regulatory framework in nearly 40 years and selecting nine sponsor–research institution pairs for a pilot program to accelerate first-in-human trials.",
+        "Launched six months ago, Operation TrialBlazer aims to accelerate and modernize U.S. clinical trials from the earliest human studies through late-stage development.",
+        "For decades, randomized clinical trials have served as the gold standard for evaluating the safety and effectiveness of new medical treatments."
       ]
     },
     {
       "type": "bad",
       "source": "U.S. Bureau of Economic Analysis",
-      "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026",
-      "sourceTitle": "Personal Income and Outlays, October 2026",
-      "publishedAt": "2026-11-25T13:30:00+00:00",
-      "checkedAt": "2026-11-25T22:28:40.029795+00:00",
+      "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+      "sourceTitle": "Personal Income and Outlays, November 2026",
+      "publishedAt": "2026-12-23T13:30:00+00:00",
+      "checkedAt": "2026-12-23T19:34:48.003994+00:00",
       "supportingPassages": [
-        "Personal income increased $201.8 billion (0.7 percent at a monthly rate) in October, according to estimates released today by the U.S. Bureau of Economic Analysis (BEA).",
-        "Disposable personal income (DPI)—personal income less personal current taxes—increased $200.5 billion (0.8 percent), and personal consumption expenditures (PCE) increased $63.8 billion (0.3 percent).",
-        "From the preceding month, the PCE price index for October increased 0.3 percent."
+        "Personal income increased $94.3 billion (0.3 percent at a monthly rate) in November, according to estimates released today by the U.S. Bureau of Economic Analysis (BEA).",
+        "Disposable personal income (DPI)—personal income less personal current taxes—increased $85.6 billion (0.3 percent), and personal consumption expenditures (PCE) increased $89.2 billion (0.4 percent).",
+        "From the preceding month, the PCE price index for November increased 0.1 percent."
       ]
     },
     {
       "type": "ugly",
       "source": "Federal Trade Commission",
-      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/11/shein-pay-100-million-over-allegations-deceptive-unfair-practices",
-      "sourceTitle": "SHEIN to Pay $100 Million Over Allegations of Deceptive and Unfair Practices",
-      "publishedAt": "2026-11-24T12:00:00+00:00",
-      "checkedAt": "2026-11-25T22:28:40.029795+00:00",
+      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-sue-roblox-putting-children-risk-online-sexual-predation-deceiving-users-about-safety",
+      "sourceTitle": "FTC, States Sue Roblox for Putting Children at Risk of Online Sexual Predation, Deceiving Users about Safety and Control Features and Violating Children’s Privacy",
+      "publishedAt": "2026-12-22T12:00:00+00:00",
+      "checkedAt": "2026-12-23T19:34:48.003994+00:00",
       "supportingPassages": [
-        "SHEIN will pay $100 million in consumer redress to settle Federal Trade Commission allegations that the fast-fashion retailer made it unreasonably difficult for consumers to resolve purchase issues, failed to keep its shipping promises, suppressed negative reviews and made deceptive supply chain and cotton-origin claims, all in violation of the law.",
-        "In a complaint, the FTC alleges that, through its practices, SHEIN violated Section 5 of the FTC Act, the Mail, Internet, or Telephone Order Merchandise Rule, and the Rule on the Use of Consumer Reviews and Testimonials.",
-        "The complaint alleges that SHEIN marketed fast, transparent and reliable shipping but tens of thousands of consumers reported that their orders arrived days, weeks or months late, while some consumers never received their orders at all."
+        "In a complaint filed partially under seal, the FTC, the Pennsylvania attorney general and Utah Division of Consumer Protection allege that Roblox and its co-founder and CEO David Baszucki promoted the gaming site as a safe place for children while repeatedly taking steps to protect Roblox’s profits at the expense of child safety.",
+        "For years, Roblox has hindered parents’ ability to protect their children and young teens from harms by failing to provide notice to parents about their children’s use of the service or requiring parental involvement to set up or approve a child’s account or communication features.",
+        "The FTC alleges, however, that such claims are false or misleading."
       ]
     }
   ]

@@ -1,52 +1,52 @@
 {
-  "date": "2026-11-25",
+  "date": "2026-12-23",
   "timezone": "America/Chicago",
   "revision": 0,
   "reviewStatus": "automated",
   "items": [
     {
       "type": "good",
-      "headline": "FDA Approves First Treatment…",
+      "headline": "FDA Proposes First Major…",
       "summaries": [
-        "U.S. Food and Drug Administration reports: The U.S. Food and Drug Administration today approved Welgemda (ribitol), the first medicine for treating limb-girdle muscular dystrophy type 2I/R9 (LGMD2I/R9), a rare inherited muscle disease, for adults and pediatric patients weighing at least 30 kg.",
-        "U.S. Food and Drug Administration reports: Welgemda is the first therapy approved for any form of limb-girdle muscular dystrophy.",
-        "U.S. Food and Drug Administration reports: LGMD2I/R9 is caused by mutations in the FKRP gene, which disrupt a key biological process in muscle cells."
+        "U.S. Food and Drug Administration reports: The U.S. Food and Drug Administration today advanced the Trump Administration’s Operation TrialBlazer with two actions: proposing the first major overhaul of its clinical trial regulatory framework in nearly 40 years and selecting nine sponsor–research institution pairs for a pilot program to accelerate first-in-human trials.",
+        "U.S. Food and Drug Administration reports: Launched six months ago, Operation TrialBlazer aims to accelerate and modernize U.S. clinical trials from the earliest human studies through late-stage development.",
+        "U.S. Food and Drug Administration reports: For decades, randomized clinical trials have served as the gold standard for evaluating the safety and effectiveness of new medical treatments."
       ],
       "editorNote": "Automatically selected and excerpted from U.S. Food and Drug Administration. Category assignment is editorial; this draft has not been independently fact-checked.",
       "source": {
         "name": "U.S. Food and Drug Administration",
-        "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-limb-girdle-muscular-dystrophy-type-2ir9",
-        "publishedAt": "2026-11-23"
+        "url": "https://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer",
+        "publishedAt": "2026-12-18"
       }
     },
     {
       "type": "bad",
       "headline": "PCE price increases reported",
       "summaries": [
-        "U.S. Bureau of Economic Analysis reports: Personal income increased $201.8 billion (0.7 percent at a monthly rate) in October, according to estimates released today by the U.S. Bureau of Economic Analysis (BEA).",
-        "U.S. Bureau of Economic Analysis reports: Disposable personal income (DPI)—personal income less personal current taxes—increased $200.5 billion (0.8 percent), and personal consumption expenditures (PCE) increased $63.8 billion (0.3 percent).",
-        "U.S. Bureau of Economic Analysis reports: From the preceding month, the PCE price index for October increased 0.3 percent."
+        "U.S. Bureau of Economic Analysis reports: Personal income increased $94.3 billion (0.3 percent at a monthly rate) in November, according to estimates released today by the U.S. Bureau of Economic Analysis (BEA).",
+        "U.S. Bureau of Economic Analysis reports: Disposable personal income (DPI)—personal income less personal current taxes—increased $85.6 billion (0.3 percent), and personal consumption expenditures (PCE) increased $89.2 billion (0.4 percent).",
+        "U.S. Bureau of Economic Analysis reports: From the preceding month, the PCE price index for November increased 0.1 percent."
       ],
       "editorNote": "Automatically selected and excerpted from U.S. Bureau of Economic Analysis. Category assignment is editorial; this draft has not been independently fact-checked.",
       "source": {
         "name": "U.S. Bureau of Economic Analysis",
-        "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026",
-        "publishedAt": "2026-11-25"
+        "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+        "publishedAt": "2026-12-23"
       }
     },
     {
       "type": "ugly",
-      "headline": "SHEIN to Pay $100 Million…",
+      "headline": "FTC, States Sue Roblox for…",
       "summaries": [
-        "Federal Trade Commission reports: SHEIN will pay $100 million in consumer redress to settle Federal Trade Commission allegations that the fast-fashion retailer made it unreasonably difficult for consumers to resolve purchase issues, failed to keep its shipping promises, suppressed negative reviews and made deceptive supply chain and cotton-origin claims, all in violation of the law.",
-        "Federal Trade Commission reports: In a complaint, the FTC alleges that, through its practices, SHEIN violated Section 5 of the FTC Act, the Mail, Internet, or Telephone Order Merchandise Rule, and the Rule on the Use of Consumer Reviews and Testimonials.",
-        "Federal Trade Commission reports: The complaint alleges that SHEIN marketed fast, transparent and reliable shipping but tens of thousands of consumers reported that their orders arrived days, weeks or months late, while some consumers never received their orders at all."
+        "Federal Trade Commission reports: In a complaint filed partially under seal, the FTC, the Pennsylvania attorney general and Utah Division of Consumer Protection allege that Roblox and its co-founder and CEO David Baszucki promoted the gaming site as a safe place for children while repeatedly taking steps to protect Roblox’s profits at the expense of child safety.",
+        "Federal Trade Commission reports: For years, Roblox has hindered parents’ ability to protect their children and young teens from harms by failing to provide notice to parents about their children’s use of the service or requiring parental involvement to set up or approve a child’s account or communication features.",
+        "Federal Trade Commission reports: The FTC alleges, however, that such claims are false or misleading."
       ],
       "editorNote": "Automatically selected and excerpted from Federal Trade Commission. Category assignment is editorial; this draft has not been independently fact-checked.",
       "source": {
         "name": "Federal Trade Commission",
-        "url": "https://www.ftc.gov/news-events/news/press-releases/2026/11/shein-pay-100-million-over-allegations-deceptive-unfair-practices",
-        "publishedAt": "2026-11-24"
+        "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-sue-roblox-putting-children-risk-online-sexual-predation-deceiving-users-about-safety",
+        "publishedAt": "2026-12-22"
       }
     }
   ]
