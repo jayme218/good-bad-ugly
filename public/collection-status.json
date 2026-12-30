@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-29T20:45:50.133418Z",
-  "editionDate": "2026-12-29",
+  "checkedAt": "2026-12-30T23:33:36.003032Z",
+  "editionDate": "2026-12-30",
   "outcome": "skipped",
   "reason": "insufficient-stories",
   "eligible": {
     "good": 0,
     "bad": 0,
-    "ugly": 1
+    "ugly": 2
   },
   "sources": [
     {
@@ -30,10 +30,10 @@
       "exclusions": {
         "duplicate": 0,
         "unavailable": 0,
-        "unsuitable": 0,
+        "unsuitable": 1,
         "insufficientEvidence": 0,
         "requestLimit": 0,
-        "noRecentEntries": 5
+        "noRecentEntries": 4
       }
     },
     {
@@ -67,22 +67,22 @@
       "name": "U.S. Bureau of Economic Analysis",
       "candidates": 0,
       "exclusions": {
-        "duplicate": 1,
+        "duplicate": 0,
         "unavailable": 0,
-        "unsuitable": 1,
+        "unsuitable": 0,
         "insufficientEvidence": 0,
         "requestLimit": 0,
-        "noRecentEntries": 0
+        "noRecentEntries": 1
       }
     },
     {
       "id": "doj",
       "name": "U.S. Department of Justice",
-      "candidates": 1,
+      "candidates": 2,
       "exclusions": {
         "duplicate": 0,
         "unavailable": 0,
-        "unsuitable": 4,
+        "unsuitable": 7,
         "insufficientEvidence": 0,
         "requestLimit": 0,
         "noRecentEntries": 0
@@ -103,7 +103,7 @@
     }
   ],
   "workflow": {
-    "runId": "52610197986",
+    "runId": "52831061736",
     "runAttempt": 1
   }
 }
